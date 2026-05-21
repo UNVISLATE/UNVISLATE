@@ -24,11 +24,19 @@
 <div id="projects" align="center">
     <h3>Мои работы:</h3>
     <div>
-        <a href="https://unvi.xyz">
-            <img src="assets/TGSupBot.png" alt="Website Badge" width="420"/>
+        <a href="https://unviproxy.ru">
+            <img src="assets/UNVIProxy.png" alt="Website Badge" width="420"/>
+        </a>
+        <a href="https://t.me/UNVISLATE">
+            <img src="assets/AIOSupportBot.png" alt="Website Badge" width="420"/>
+        </a>
+    </div>
+    <div>
+        <a href="https://t.me/UNVISLATE">
+            <img src="assets/AppInstaller.png" alt="Website Badge" width="420"/>
         </a>
         <a href="https://unvi.xyz">
-            <img src="assets/DepInstaller.png" alt="Website Badge" width="420"/>
+            <img src="assets/NULL.png" alt="Website Badge" width="420"/>
         </a>
     </div>
     <h6>
